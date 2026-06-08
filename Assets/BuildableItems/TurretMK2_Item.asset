@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1be9fdc2c307a914fadc083b8f9b6fd0, type: 3}
+  m_Name: TurretMK2_Item
+  m_EditorClassIdentifier: Assembly-CSharp::BuildableItem
+  itemName: TurretMK2
+  category: Gun
+  icon: {fileID: 0}
+  prefab: {fileID: 7932210131473159376, guid: 4e35b0cdd3c448b4baa6b10ae29210c1, type: 3}
